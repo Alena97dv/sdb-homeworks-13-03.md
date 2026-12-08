@@ -12,7 +12,10 @@
 
 
 ![Название скриншота 1](https://github.com/Alena97dv/sdb-homeworks-13-03.md/blob/main/Снимок%20экрана%202026-12-08%20152545.png)`
-![Название скриншота 1](https://github.com/Alena97dv/sdb-homeworks-13-03.md/blob/main/Снимок%20экрана%202026-12-08%20152545.png)`
+
+![Название скриншота 1](https://github.com/Alena97dv/sdb-homeworks-13-03.md/blob/main/Снимок%20экрана%202026-12-08%20152453.png)`
+
+![Название скриншота 1](https://github.com/Alena97dv/sdb-homeworks-13-03.md/blob/main/Снимок%20экрана%202026-12-08%20152453.png)`
 
 ---
 
